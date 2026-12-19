@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfólio profissional de estudante de Engenharia Elétrica — trajetória acadêmica, projetos, conhecimentos técnicos e contato." />
+  <title>Alailton Freitas — Portfólio de Engenharia Elétrica</title>
+
+  <!-- Tipografia Space Grotesk (títulos/destaques) + DM Sans (corpo/UI) + JetBrains Mono (detalhes técnicos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#sobre">Ir para o conteúdo principal</a>
+
+  <!-- Navbar fixa com Glassmorphism -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#sobre" class="brand" aria-label="Início do portfólio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name" id="nav-brand-name">Alailton Freitas</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menu de navegação"
+        aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#sobre" class="nav-link is-active" data-section="sobre">Sobre mim</a></li>
+          <li><a href="#projetos" class="nav-link" data-section="projetos">Projetos</a></li>
+          <li><a href="#conhecimentos" class="nav-link" data-section="conhecimentos">Conhecimentos</a></li>
+          <li><a href="#contato" class="nav-link" data-section="contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEÇÃO 1: SOBRE MIM -->
+    <section id="sobre" class="section hero-section" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow" id="hero-role">Estudante de Engenharia Elétrica</p>
+          <h1 class="hero-title" id="hero-name">Alailton Freitas</h1>
+          <p class="hero-academic" id="hero-academic"></p>
+          <p class="hero-tagline" id="hero-tagline" hidden></p>
+          <div class="hero-bio" id="hero-bio"></div>
+
+          <div class="hero-highlights" id="hero-highlights">
+            <div class="highlight-item" id="hero-interests-block" hidden>
+              <span class="highlight-label">Áreas de interesse</span>
+              <p class="highlight-text" id="hero-interests"></p>
+            </div>
+            <div class="highlight-item" id="hero-objective-block" hidden>
+              <span class="highlight-label">Objetivo profissional</span>
+              <p class="highlight-text" id="hero-objective"></p>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary" id="btn-hero-projects">
+              Conheça meus projetos
+            </a>
+            <a href="#" class="btn btn-secondary" id="btn-hero-cv" download>
+              Baixar currículo
+            </a>
+            <a href="#contato" class="btn btn-outline" id="btn-hero-contact">
+              Entre em contato
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal" id="hero-media">
+          <div class="photo-frame" id="photo-frame">
+            <!-- Preenchido dinamicamente por js/main.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: PROJETOS -->
+    <section id="projetos" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Trajetória prática</span>
+          <h2 class="section-title" id="projects-heading">Projetos</h2>
+          <p class="section-subtitle" id="projects-subtitle">
+            Projetos acadêmicos e técnicos desenvolvidos durante a graduação em Engenharia Elétrica.
+          </p>
+        </div>
+
+        <div class="project-showcase-container" id="projects-container">
+          <!-- Projeto único com galeria renderizado dinamicamente por js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: CONHECIMENTOS TÉCNICOS -->
+    <section id="conhecimentos" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Base técnica</span>
+          <h2 class="section-title" id="skills-heading">Conhecimentos</h2>
+          <p class="section-subtitle" id="skills-subtitle">
+            Ferramentas, linguagens, softwares e recursos técnicos utilizados nos estudos e projetos.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Cards individuais renderizados dinamicamente por js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: CONTATO -->
+    <section id="contato" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-intro">
+            <span class="section-kicker">Contato</span>
+            <h2 class="section-title" id="contact-heading">Vamos conversar?</h2>
+            <p class="contact-lead" id="contact-lead">
+              Tem uma oportunidade ou projeto em mente? Entre em contato!
+            </p>
+
+            <div class="contact-primary-links">
+              <a href="#" class="whatsapp-text-link" id="whatsapp-direct-link" target="_blank" rel="noopener noreferrer"
+                hidden>
+                <span>Enviar uma mensagem</span>
+                <span class="arrow-icon" aria-hidden="true">↗</span>
+              </a>
+
+              <a href="#" class="cv-inline-link" id="contact-cv-link" download hidden>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12" />
+                  <path d="m7 10 5 5 5-5" />
+                  <path d="M5 20h14" />
+                </svg>
+                <span>Baixar currículo em PDF</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-channels" id="contact-channels">
+            <!-- Canais de contato renderizados dinamicamente por js/main.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy"></p>
+      <a href="#sobre" class="back-to-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox leve para visualização ampliada das fotografias do projeto -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Visualização ampliada da fotografia"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-toolbar">
+        <span class="lightbox-counter" id="lightbox-counter">1 / 3</span>
+        <button
+          type="button"
+          class="lightbox-close"
+          id="lightbox-close"
+          aria-label="Fechar imagem ampliada"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button
+          type="button"
+          class="lightbox-nav lightbox-prev"
+          id="lightbox-prev"
+          aria-label="Fotografia anterior"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <figure class="lightbox-figure">
+          <img id="lightbox-image" src="" alt="" />
+        </figure>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-next"
+          id="lightbox-next"
+          aria-label="Próxima fotografia"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
